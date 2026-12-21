@@ -1,13 +1,13 @@
 Di kota ini, toko yang lambat membalas *chat* langsung ditinggal pelanggannya.
 Karena itu, One Engage dari Sinar Mas dan *Meta* membuka Martech Hackathon.
-*422 tim* mahasiswa langsung mendaftar.
+*422* *tim* mahasiswa langsung mendaftar.
 Misinya: membuat agen AI di *WhatsApp* dengan Meta Business Agent.
-Agen itu menemani pelanggan dari kenal brand, membeli, sampai *kembali lagi*.
+Agen itu menemani pelanggan dari kenal brand, membeli, sampai *kembali* *lagi*.
 Ada enam *brand* nyata untuk dipilih, dari internet rumah sampai investasi.
-Fase satu: pilih use case, lalu kirim *proposal* paling lambat 31 Desember.
+Fase satu: pilih use case sampai 16 Desember, lalu kirim *proposal* paling lambat 31 Desember.
 Belum perlu aplikasi jadi. Juri ingin dokumen yang *jelas*, bukan slide.
 Masalah harus *dibuktikan* dengan wawancara, dan jangan serahkan semuanya ke AI.
 Nilai terbesar, dua puluh persen, ada di *solusi* dan manfaatnya.
 Dari 422 tim, hanya *24* yang lolos. Lalu 12, lalu *6*.
-Enam tim terakhir membangun prototipe di *Hackathon Day*, 28 sampai 29 Januari.
+Enam tim terakhir membangun prototipe di *Hackathon* *Day*, 28 sampai 29 Januari.
 Jadi, kalau pelangganmu chat sekarang, siapa yang *menjawab*?

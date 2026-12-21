@@ -44,7 +44,8 @@ Salin seluruh isi kotak di bawah ini, tempel di chat Antigravity, lalu kirim. Ti
 
 === ATURAN UTAMA ===
 - Bahasa: Indonesia.
-- Pakai naskah di bawah PERSIS kata per kata sebagai script.txt. Jangan menambah, mengurangi, atau mengganti kalimat. Kata di antara *bintang* adalah kata sorotan caption kuning.
+- Pakai naskah di bawah PERSIS kata per kata sebagai script.txt. Jangan menambah, mengurangi, atau mengganti kalimat. Kata di antara *bintang* adalah kata sorotan caption kuning, dihitung per kata.
+- intake_tts.py membuang tanda *. Sesudah intake, tulis ulang script.txt persis seperti naskah di bawah (dengan tanda *) sebelum menulis shots.js.
 - Suara narator: id-ID-ArdiNeural (laki-laki). Semua kalimat, termasuk dialog, dibacakan oleh narator yang sama.
 - Durasi target 28-38 detik, mengikuti panjang suara.
 - Setiap shot 1,5-4,5 detik. Ikat awal tiap shot ke kata pemicu yang disebut di daftar shot (pakai indeks kata dari intake_summary.json atau K.find).
@@ -62,7 +63,7 @@ Dinda berbisik, "Bilang saja yang sebenarnya."
 "Maaf, Bu. Aku *lupa* mengerjakannya."
 Seketika, Raka bisa *bergerak* lagi.
 Bu Guru tersenyum. "Terima kasih sudah jujur. Kerjakan sekarang, ya."
-Jujur memang berat. Tapi bohong membuatmu *diam di tempat*.
+Jujur memang berat. Tapi bohong membuatmu *diam* *di* *tempat*.
 
 === TOKOH ===
 1. RAKA (tokoh utama) -> characters/hero.json. Ubah field ini saja:
@@ -71,12 +72,12 @@ Jujur memang berat. Tapi bohong membuatmu *diam di tempat*.
 2. DINDA (teman sebangku Raka) -> K.char("dinda", "girl", overrides): baju #E94B8A, celana #3A3A5A, rambut ponytail warna #3B2416.
 3. BU GURU -> K.char("guru", "teacher", overrides): baju #2F8F6B.
 4. NPC PEMBOHONG di plaza (hanya shot 1-2) -> K.char("npc", "bully").
-5. TEMAN SEKELAS -> s.crowd("murid", ...) sekitar 6-8 murid duduk di kelas.
+5. TEMAN SEKELAS -> s.crowd di kursi bawaan classroom (desk0..desk5), murid duduk di kelas. s.crowd memakai nama kursi/spot bawaan set, bukan nama bebas.
 6. WARGA KOTA -> s.crowd("warga", ...) berjalan di plaza pada shot 1.
 
 === SET ===
 - Shot 1-2: plaza, light day.
-- Shot 3-11: classroom, light indoor. Raka duduk di bangku tengah, Dinda di sebelah kanannya, Bu Guru berdiri di depan kelas.
+- Shot 3-11: classroom, light indoor. Raka duduk di bangku tengah, Dinda di sebelah kanannya, Bu Guru berdiri di depan kelas. Papan tulis s.board('PR HARI INI') supaya teks bawaan "MATH TEST" tidak muncul.
 - Shot 12: schoolyard, light sunset.
 
 === DAFTAR SHOT ===
@@ -132,7 +133,7 @@ Format: kata pemicu | set | kamera | aksi tokoh | ekspresi | SFX.
 | Dinda | Teman sebangku, suara hati Raka | preset `girl` | Rambut `ponytail` cokelat tua (#3B2416), baju merah muda #E94B8A, celana #3A3A5A | Tenang dan jujur |
 | Bu Guru | Wali kelas | preset `teacher` | Baju hijau #2F8F6B | Tegas tetapi hangat |
 | NPC pembohong | Contoh aturan di awal | preset `bully` | Default preset | Licik, muncul 2 shot saja |
-| Teman sekelas | Penonton reaksi | `s.crowd("murid")` | Default, 6-8 orang | Kaget lalu lega |
+| Teman sekelas | Penonton reaksi | `s.crowd(...)` di kursi `desk0`..`desk5` | Default, sampai 6 orang | Kaget lalu lega |
 | Warga kota | Suasana | `s.crowd("warga")` | Default | Ramai, berjalan |
 
 Isi `hero.json` untuk Raka (field lain dibiarkan apa adanya):
@@ -159,7 +160,7 @@ Kenapa warnanya begini: oranye Raka kontras dengan hijau Bu Guru dan merah muda 
 | Set skill | Cahaya | Dipakai di shot | Suasana |
 |---|---|---|---|
 | `plaza` | `day` | 1-2 | Kota ramai, memperkenalkan aturan dunia |
-| `classroom` | `indoor` | 3-11 | Konflik utama |
+| `classroom` | `indoor` | 3-11 | Konflik utama. Papan tulis bawaan "MATH TEST / 7 x 8 = ?" diganti `s.board('PR HARI INI')` |
 | `schoolyard` | `sunset` | 12 | Penutup yang hangat |
 
 Properti dari skill: `book` dan `paper` (PR kosong Raka), `marker` (Bu Guru). Tidak perlu properti lain.
@@ -168,7 +169,7 @@ Properti dari skill: `book` dan `paper` (PR kosong Raka), `marker` (Bu Guru). Ti
 
 ## 6. Naskah dan suara
 
-**Naskah final** sama dengan di prompt Bagian 2. Kata di antara `*bintang*` menjadi kata sorotan kuning di caption.
+**Naskah final** sama dengan di prompt Bagian 2. Kata di antara `*bintang*` menjadi kata sorotan kuning di caption. Engine menghitung sorotan **per satu kata**, jadi frasa ditulis `*diam* *di* *tempat*`, bukan `*diam di tempat*`. `intake_tts.py` membuang tanda `*` saat membuat suara, jadi `script.txt` harus ditulis ulang dengan tanda `*` sesudah intake.
 
 | Atribut suara | Isi |
 |---|---|
@@ -238,7 +239,7 @@ Semua efek memakai SFX bawaan skill (`s.sfx(nama, waktu, gain)`):
 | Guru memaafkan | `ding` | rendah |
 | Penutup | `kids_laugh` | rendah |
 
-Musik latar tidak tersedia di `/roblox3d` (skill ini hanya punya SFX). Kalau ingin musik, tambahkan sesudah render di CapCut dengan volume sekitar 10-15%, supaya suara narator tetap jelas.
+Musik latar bisa langsung masuk render: `mix.mjs` mengambil otomatis file pertama di folder `music/` dan menurunkan volumenya di bawah suara narator (default `--music-db -21`). Kalau folder `music/` kosong, video hanya berisi suara narator dan SFX. Pakai musik bebas hak cipta.
 
 ---
 
@@ -249,7 +250,8 @@ Musik latar tidak tersedia di `/roblox3d` (skill ini hanya punya SFX). Kalau ing
 - [ ] Raka membeku tepat di kata "membeku" (kalimat ke-5) dan bergerak lagi di "Seketika".
 - [ ] Laporan QA preview bersih: tidak ada `clip`, `overlap`, `framing`, `blocked`, atau `dark`.
 - [ ] Tidak ada wajah atau kepala tokoh yang tertutup caption.
-- [ ] Kata sorotan kuning muncul pada kata yang benar.
+- [ ] Kata sorotan kuning muncul pada kata yang benar, termasuk *diam* *di* *tempat*.
+- [ ] Teks bawaan papan tulis "MATH TEST" tidak muncul.
 - [ ] Efek suara tidak lebih keras dari suara narator.
 - [ ] Tidak ada logo atau nama game di video maupun judul.
 
