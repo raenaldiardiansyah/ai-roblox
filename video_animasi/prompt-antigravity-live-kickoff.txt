@@ -1,0 +1,76 @@
+/roblox3d Buat video TikTok 9:16 (1080x1920) berdurasi sekitar 60 detik dari naskah dan arahan sutradara di bawah. Jalankan sampai selesai tanpa bertanya, lalu berikan path out/tiktok_final.mp4.
+
+=== ATURAN UTAMA ===
+- Bahasa: Indonesia. Video ini ringkasan live kick-off Martech Hackathon.
+- Pakai naskah di bawah PERSIS kata per kata sebagai script.txt. Jangan menambah, mengurangi, atau mengganti kalimat, meskipun naskah lebih panjang dari 45 detik. Kata di antara *bintang* adalah kata sorotan caption kuning.
+- Suara narator: id-ID-ArdiNeural, gaya energik seperti trailer. Satu narator untuk semua kalimat.
+- Durasi target 55-65 detik, mengikuti panjang suara.
+- Setiap shot 1,5-4,5 detik (shot 17 boleh sampai 6 detik). Ikat awal tiap shot ke kata pemicu yang disebut (pakai indeks kata dari intake_summary.json atau K.find).
+- Gaya: cepat, lucu, informatif. Warna cerah.
+- Jangan memakai logo resmi 1ENGAGE, Meta, WhatsApp, atau aset game mana pun. Semua karakter adalah karakter balok buatan sendiri.
+
+=== NASKAH (script.txt) ===
+Di kota ini, toko yang lambat membalas *chat* langsung ditinggal pelanggannya.
+Karena itu, One Engage dari Sinar Mas dan *Meta* membuka Martech Hackathon.
+*422 tim* mahasiswa langsung mendaftar.
+Misinya: membuat agen AI di *WhatsApp* dengan Meta Business Agent.
+Agen itu menemani pelanggan dari kenal brand, membeli, sampai *kembali lagi*.
+Ada enam *brand* nyata untuk dipilih, dari internet rumah sampai investasi.
+Fase satu: pilih use case, lalu kirim *proposal* paling lambat 31 Desember.
+Belum perlu aplikasi jadi. Juri ingin dokumen yang *jelas*, bukan slide.
+Masalah harus *dibuktikan* dengan wawancara, dan jangan serahkan semuanya ke AI.
+Nilai terbesar, dua puluh persen, ada di *solusi* dan manfaatnya.
+Dari 422 tim, hanya *24* yang lolos. Lalu 12, lalu *6*.
+Enam tim terakhir membangun prototipe di *Hackathon Day*, 28 sampai 29 Januari.
+Jadi, kalau pelangganmu chat sekarang, siapa yang *menjawab*?
+
+=== TOKOH ===
+1. RAKA (ketua tim) -> characters/hero.json. Ubah field ini saja:
+   hair: short | face: hero | sleeves: short | extras: ["backpack:#1FA37A", "badge:#FFD400"]
+   skin: #E8B98A | shirt: #2E86FF | pants: #263238 | hair_color: #1E1A17
+2. DINDA -> K.char("dinda", "girl", overrides): rambut ponytail #3B2416, baju #E94B8A.
+3. BIMA -> K.char("bima", "kid", overrides): rambut cap, baju #F5B700.
+4. PAK BUDI (pemilik toko) -> K.char("budi", "dad", overrides): baju #6D4C41, extras apron:#8D6E63.
+5. PAK WALI (pembawa acara) -> K.char("wali", "mayor").
+6. BU MENTOR -> K.char("mentor", "teacher", overrides): baju #2F8F6B.
+7. JURI -> K.char("juri", "judge"), memegang prop gavel.
+8. PEMBELI -> s.crowd("pembeli", ...) 4-5 orang di plaza.
+9. PESERTA -> s.crowd("peserta", ...) sebanyak mungkin di auditorium dan townhall.
+
+=== SET ===
+- Shot 1-2 dan 6-7: plaza, light day. Toko Pak Budi dengan prop sign.
+- Shot 3-5: auditorium, light indoor. Pak Wali di prop micStand.
+- Shot 8-13: classroom, light indoor.
+- Shot 14-16: townhall, light day.
+- Shot 17: gym, light indoor, prop trophy di meja.
+- Shot 18-19: plaza, light sunset.
+
+=== DAFTAR SHOT ===
+Format: kata pemicu | set | kamera | aksi | ekspresi | SFX | teks layar.
+
+1. "Di kota ini" | plaza day | wide dari atas, orbit pelan | plaza ramai, Pak Budi di depan papan toko | happy | sfx chat pelan | -
+2. "toko yang lambat" | plaza day | medium ke Pak Budi | Pak Budi yawn, pembeli walk menjauh | Pak Budi sleepy, pembeli angry | sfx crickets, footsteps | s.stamp("CHAT TIDAK DIBALAS") di kata "ditinggal"
+3. "Karena itu" | auditorium indoor | medium ke panggung, push pelan | Pak Wali di micStand, wave lalu present | proud | sfx applause | s.title("MARTECH HACKATHON")
+4. "422 tim" | auditorium | wide dari panggung ke penonton | peserta cheer dan jump | laugh | sfx cheer | s.stamp("422 TIM")
+5. "Misinya" | auditorium | medium tiga tokoh Raka, Dinda, Bima | Raka point_up, Dinda dan Bima nod | focus | sfx ding | s.stamp("AGEN AI DI WHATSAPP")
+6. "Agen itu menemani" | plaza day | medium, orbit setengah putaran | Raka present ke Pak Budi, satu pembeli walk mendekat | Pak Budi surprised | sfx whoosh | -
+7. "kembali lagi" | plaza day | wide | pembeli kembali dan clap, Pak Budi celebrate | happy | sfx cashier lalu coin | -
+8. "Ada enam brand" | classroom indoor | medium tim di meja | Raka think, Dinda look_around, Bima shrug | focus | sfx pop | s.title("6 BRAND NYATA")
+9. "Fase satu" | classroom | medium Bu Mentor | Bu Mentor write dengan prop marker, lalu point ke tim | neutral | sfx marker | s.stamp("31 DESEMBER") di kata "31"
+10. "Belum perlu aplikasi jadi" | classroom | close-up Dinda | Dinda hold prop paper | smile | sfx paper | -
+11. "bukan slide" | classroom | medium Bu Mentor | Bu Mentor headshake lalu nod ke kertas Dinda | smug | sfx buzzer pelan | -
+12. "Masalah harus dibuktikan" | classroom | medium dua tokoh | Bima talk dengan satu murid, lalu write | focus | sfx click | -
+13. "jangan serahkan" | classroom | close-up Raka lalu Bu Mentor | Raka rub_hands, Bu Mentor cross lalu headshake | Raka sly, Bu Mentor angry | sfx bonk | -
+14. "Nilai terbesar" | townhall day | medium juri | juri hold gavel, Raka write | focus | sfx sparkle | s.title("SOLUSI 20%")
+15. "Dari 422 tim" | townhall | wide, kamera mundur | kerumunan peserta, juri slam gavel, sebagian peserta walk keluar | shock | sfx hammer di kata "24" | s.stamp("24")
+16. "Lalu 12" | townhall | push cepat ke tim Raka | tim Raka tetap berdiri, hands_head lalu celebrate | worried lalu laugh | sfx whoosh di "12", boom di "6" | s.stamp("12") lalu s.stamp("6")
+17. "Enam tim terakhir" | gym indoor | orbit penuh pelan | tim ready_clap, hold, cheer; trophy di meja | focus lalu proud | sfx rise lalu confetti | s.title("HACKATHON DAY 28-29 JAN")
+18. "Jadi, kalau pelangganmu" | plaza sunset | wide, kamera mundur | Pak Budi tersenyum, pembeli ramai kembali | happy | sfx kids_laugh pelan | -
+19. "siapa yang menjawab" | plaza sunset | close-up Raka menghadap kamera | Raka wink lalu point ke kamera | grin | sfx pop | s.title("SIAPA YANG MENJAWAB?") di 1,5 detik terakhir
+
+=== QA DAN RENDER ===
+- Jalankan preview dulu, lihat contact.jpg dan laporan QA (clip, overlap, framing, blocked, dark). Perbaiki semua shot yang ditandai sebelum render final.
+- Pastikan stempel 422, 24, 12, 6, dan 31 DESEMBER muncul tepat saat angkanya diucapkan.
+- Kepala tokoh di sepertiga atas layar supaya tidak tertutup caption.
+- Render final, mix audio, lalu export_tiktok ke out/tiktok_final.mp4.
+- Laporkan path out/tiktok_final.mp4 dan out/final_phone.mp4.

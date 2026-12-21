@@ -1,0 +1,675 @@
+[0:00:15] Kandung, abisap ya?
+[0:01:35] Dia akan kekas.
+[0:02:02] Dia mau kekas.
+[0:02:04] Dia mau kekas.
+[0:03:40] Lu mau kekam nih.
+[0:03:44] Lu mau kekam sih.
+[0:03:46] Lu mau kekam.
+[0:03:48] Halo selamat, sorry temen-temen.
+[0:04:28] Sorry kak.
+[0:04:34] Sorry.
+[0:04:36] Selamat, sorry kak.
+[0:04:38] Kita sambil menunggu temen-temen dari
+[0:04:40] pesartanya ya untuk join ya.
+[0:04:42] Boleh mungkin untuk sementara sambil kita
+[0:04:44] Bila kita nunggu, boleh dikasih reaksi-nya untuk kick-off kita hari ini,
+[0:04:49] karena kita sudah sudah close registration,
+[0:04:51] dan total dari pesertanya ada 422 tims,
+[0:04:59] dimana kita akan berkerja sama, berkolaborasi bareng-bareng,
+[0:05:02] dan berkompetisi dan belajar bareng-bareng bagaimana kita bisa belajar menjadi
+[0:05:06] Martech Innovators.
+[0:05:07] Oke, kita akan mulai sekitar satu menit lagi,
+[0:05:13] Dimana nanti kita akan mendengarkan beberapa paparan terkait program introduction,
+[0:05:18] kemudian juga nanti perkenalan terkait scoring dan structure dan business case
+[0:05:25] yang nantinya teman-teman bisa pelajari dan membuat sebuah proposal business
+[0:05:28] untuk menjadi pemenang nantinya.
+[0:05:31] Oke, kita tunggu teman-teman sebentar ya.
+[0:05:33] Dan juga sebagai informasi apabila teman-teman yang lain berhalangan untuk masuk Zoom,
+[0:06:06] kami juga menyediakan link live streaming
+[0:06:09] lalu Youtube yang ada diserahkan kepada
+[0:06:13] di WhatsApp group ya, teman-teman bisa akses melalui Youtube juga.
+[0:06:16] Oke, teman-teman bisa...
+[0:06:36] Silahkan.
+[0:06:47] Alas, suranya kurang jelas.
+[0:06:49] Oke, isim bertanya, kak, ini kan teman-teman saya sekarang ini sedang ada post-test untuk, apa ya, sebuah diulangan gitu, kak.
+[0:06:59] Nah nanti apakah di YouTube-nya akan tersedia replay live-nya atau tidak?
+[0:07:05] Ya nanti akan kami serahkan video recording.
+[0:07:10] Begimana kak, apakah bisa diulangi?
+[0:07:14] Ya nanti akan diserahkan link video recording-nya ya.
+[0:07:18] Oke, terima kasih, Kak.
+[0:07:20] Oke.
+[0:07:22] Teman-teman, untuk kita kalsali kenalan, untuk username zoom-nya boleh dalam format
+[0:07:29] nama kemudian dari universitas mana ya.
+[0:07:33] Jadi misalnya Indra underscore universitas Indonesia contohnya.
+[0:07:37] Itu teman-teman boleh, bisa diganti nama usernamenya ya.
+[0:07:41] Nama underscore universitas underscore nama team.
+[0:07:47] Tapi kalau nama timnya panjang, mungkin bisa disingkat sebagai abbreviation-nya ya.
+[0:07:52] Baik. Mungkin sebelum kita mulai, ada yang mau ditanyakan dulu dari tim?
+[0:08:07] Puan, buang dulu.
+[0:08:12] Aman ya.
+[0:08:15] Baik.
+[0:08:17] Oke, sedotan.
+[0:08:20] Apabila ada tim member yang mau join, silakan.
+[0:08:24] Kita masih Open Room di Zoom, tapi apabila berhalangan hadir melalui Zoom,
+[0:08:28] kita benar-benar mediakan link YouTube yang aku sebarkan melalui WhatsApp Group.
+[0:08:33] Oke, kita mulai sekarang. Baik, Assalamualaikum warahmatullahi wabarakatuh.
+[0:08:43] Selamat siang teman-teman, Martek Innovators.
+[0:08:47] Untuk sesi kali ini, congratulation, kita sudah resmi menjadi peserta dari Martek Hecaton,
+[0:08:54] dimana kolaborasi dari 1ingis dan neta. Untuk acara kali ini,
+[0:08:59] kita akan lebih fokus terkait kick-off socialization,
+[0:09:02] dimana kita akan menjelaskan kepada teman-teman peserta
+[0:09:06] terkait series dari hackathon-nya akan seperti apa,
+[0:09:10] kemudian juga nanti untuk structure dan business use case-nya akan seperti apa,
+[0:09:16] supaya populin nanti teman-teman bisa lebih dalam lagi
+[0:09:19] mempelajari business use case yang kita buat nantinya.
+[0:09:23] Nah, di sini nanti saya tidak sendiri, saya di temani dari perwokongan dari AIWI,
+[0:09:30] bagaimana nanti ada Pak Ferry, Pak Ferry Budiansa sebagai deputi dua.
+[0:09:35] Bidang kejetsama dan hubungan antar lembaga AIWI,
+[0:09:38] bersama Bapak Indra Purnama, deputi Luna Bidang Akademik dan Riset Innovasi AIWI.
+[0:09:45] Untuk acara kali ini kita agenda pertama, kita teman-teman silahkan
+[0:09:51] menengarkan sambitan yang pertama dari Tavaeridudiansya.
+[0:09:54] Raku deput di dua bidang kerjasama dan hubungan antar lembaga AI.
+[0:09:58] Silahkan Tavaeridudiansya.
+[0:10:01] Oke, terima kasih. Rekan dari MedTech.
+[0:10:04] Oke, selamat siang. Selamat sore semuanya.
+[0:10:08] Selamat jadra bagi kita semua.
+[0:10:10] Terima kasih kepada tim berbual engage dan meta,
+[0:10:15] serta para mitra seperti SMBV, adventure,
+[0:10:19] dan IDN Times atas terselenggarannya Martek, Hackathon, Kickoff, Socialisasi
+[0:10:26] pada hari ini ya, hari Senin, 14 Desember, 2006.
+[0:10:31] Salam kenal, saya dengan Ferry Budhianshah mewakili asociasi ikubator bisnis Indonesia
+[0:10:37] sangat mengapresiasi kolaborasi ini bagi kami di IB,
+[0:10:42] mempertemukan talenta muda khususnya masiswa dan komoditas
+[0:10:47] dari Jijaring Iku Batur di IB, dengan teknologi owner, industri nyata,
+[0:10:54] seperti ekosistem yang ada di Meta dan Martech, adalah langkah penting
+[0:10:59] untuk melahirkan ide-ide praktis dan berdampak.
+[0:11:02] Semoga acara kickoff sosialisasi ini, hari ini berjalan lancar,
+[0:11:08] membuka banyak wawasan, baru dan menginspirasi peserta
+[0:11:12] untuk menghadirkan solusi terbaik di heketon ini.
+[0:11:16] Saya ucapkan terima kasih dan selamat membuat inopasi-inopasi
+[0:11:21] berdasarkan kebutuhan dari industri.
+[0:11:23] Oke, Salam sejahtera bagi kita semua.
+[0:11:26] Salamu'alaikum warahmatullahi wabarakatuh. Selamat sore.
+[0:11:29] Waalaikumsalam warahmatullahi wabarakatuh.
+[0:11:32] Ya katon mibu, kita akan kembali.
+[0:11:34] Boleh kita kembali.
+[0:11:35] Oke teman-teman, untuk suaranya boleh tolong giniut
+[0:11:42] supaya tidak mengganggu presentasi dari kikok kita kali ini ya.
+[0:11:48] Selanjutnya kita masuk ke acara selanjutnya, kita akan menjelaskan program guidebook terkait Martek Hackathon
+[0:11:57] dimana nanti akan beberapa informasi penting untuk teman-teman pelajari
+[0:12:01] dimana nantinya supaya dapat gambaran, business use case, dan metode Martek Hackathon-nya akan seperti apa.
+[0:12:08] Jadi, perpenelan terlebih dahulu, One-In-Gauge adalah salah satu pionir dari marketing teknologi kampaní.
+[0:12:15] tapi bagian dari SINARMAS,
+[0:12:17] dimana kita juga adalah meta-business partner
+[0:12:19] dan meta-certified company
+[0:12:21] untuk business messaging strategy.
+[0:12:23] Dimana one-ingage sebagai
+[0:12:25] market company
+[0:12:27] memberikan sebuah solusi kepada
+[0:12:29] para-business dari
+[0:12:31] salam, dari
+[0:12:33] WNKM menengah hingga enterprise level
+[0:12:35] atau konglomerasi
+[0:12:37] nasional dan global untuk
+[0:12:39] memberikan whatsapp solution dan
+[0:12:41] marketing communication solution.
+[0:12:43] Dan salah satunya senel yang kami gunakan adalah WhatsApp.
+[0:12:47] Ya teman-teman boleh di reminder kembali untuk suaranya mohon di mute ya.
+[0:12:55] Ya kalau nggak gede-geran anjir?
+[0:12:58] Halo. Oke.
+[0:13:05] Nah ini untuk acara kali ini, yaitu Marteka keton
+[0:13:09] dimana kita akan mengundang para university students dari
+[0:13:13] undergraduate seperti universitas, institut dan politeknik
+[0:13:17] untuk membarkah cimpung ke sebuah ekosistem yang sangat berkesinambungan.
+[0:13:23] Dimana kita akan ditemukan dengan Kampeni Skala Nasional dan Global, yaitu Sinarmas.
+[0:13:28] Kemudian kita juga akan bekerja sama dengan Big Tech Company, yaitu Meta,
+[0:13:35] dan juga bekerja sama dengan Inkobator Business National, seperti IV,
+[0:13:39] dan juga investor dari SMDP dan His Ventures.
+[0:13:42] dimana nanti teman-teman bisa berkesempatan untuk mendapatkan informasi sebanyak-banyaknya
+[0:13:47] terkait nantinya bisa digunakan untuk pembuatan bisnis atau nantinya juga ketika lulus dari perkuliahan
+[0:13:54] bisa mendapatkan informasi yang lebih matang terkait dunia industri tua nanti akan seperti apa.
+[0:13:59] Untuk kali ini kita akan menggabungkan seluruh fakutas dengan major berbeda-beda
+[0:14:06] dari major stem ataupun social science dimana kita akan berkontribusi
+[0:14:11] dan berkolaborasi bareng-bareng untuk menciptakan sebuah solusi terkait bisnis dari partner-partner kita di Sinara Mass Group.
+[0:14:20] Kemudian ini benefit yang kita teman-teman bisa dapatkan,
+[0:14:26] di mana seluruh tim akan dapatkan sesi mentorship dari beragam strategic partner,
+[0:14:32] dimana teman-teman nanti akan belajar tentang bagaimana membuat startup,
+[0:14:36] bagaimana membuat proposal business,
+[0:14:39] dimana juga nanti akan terkait investornya juga bisa terkoneksi di sana,
+[0:14:46] dan juga yang paling menarik di antara yang lain adalah bekerja sama dengan Meta
+[0:14:51] untuk berkolebasi membuat sebuah profosal bisnis dan teknologi dari Meta juga.
+[0:14:55] Nanti teman-teman bisa dapet sertifikat dan dapet industri exposure of Sinarpas dan Meta.
+[0:15:00] Dan untuk tim yang menang, nanti kita akan...
+[0:15:03] Ya. Untuk tim yang menang nanti akan mendapatkan reward dengan total 4799 USD. Untuk nantinya diharapkan pendanaan ini bisa digunakan teman-teman untuk memutuk pembuatan bisnis atau lain-lain itu bisa di misalkan kepada teman-teman.
+[0:15:24] dan nantinya juga untuk tim yang menang mendapatkan kesempatan untuk golden ticket untuk nartek heketon di seris selanjutnya.
+[0:15:32] Karena nanti dari Meta juga banyak teknologi terbaru,
+[0:15:40] dimana nanti yang pertama kita fokus ke Meta Business Agent, yaitu AI terbaru dari Meta,
+[0:15:46] dan nanti kemudian hari di nartek heketon selanjutnya kita akan kulik lagi nih teknologi terbaru
+[0:15:52] dari meta apa saja yang kita bisa kulit untuk membuat bisnis solusi lagi.
+[0:15:57] Dan nanti juga untuk Hackathon Day, kita akan lakukan dari winning team yang menjadi
+[0:16:03] winning team yang terpilih, nanti akan kita funding untuk menjalankan project Hackathon Day
+[0:16:11] sebagai rangkaian series dari Hackathon, Martek Hackathon ini.
+[0:16:14] Kemudian ini sebuah rangkaian acaranya, kita sudah lakukan gray launching pada 24 Oktober tahun ini
+[0:16:22] kemudian kita juga sekarang sedang lakukan kick-off dan mentorship
+[0:16:25] dan nantinya teman-teman setelah kick-off ini akan menjalani beberapa mentorship
+[0:16:29] supaya nanti ketika mendapatkan use-case yang mau dikulik sama teman-teman
+[0:16:36] bisa lebih palit lagi dan sesuai ekspektasi dari bisnis ownersnya.
+[0:16:41] Dan nanti teman-teman yang lulus akan menjalani sesi mentorship dan hackathon di Jakarta
+[0:16:48] Dan nantinya untuk yang menang 1-2-3 mendapatkan kesempatan untuk mencingdeh disaksikan dan dijurikan oleh beberapa strategi partner.
+[0:16:59] Kemudian ini adalah rangkaian fase dari program seris kami.
+[0:17:07] Itu nanti kita akan terbagi menjadi 4 fase yang pertama kita sedang berada di fase pertama
+[0:17:13] bagaimana kita akan menjalani beberapa rangkaian kick-off
+[0:17:17] dan juga martech mentorship, serta use ke selection,
+[0:17:21] serta submission dari proposal-nya.
+[0:17:23] Nanti dari fase yang pertama ini lah,
+[0:17:26] kita akan eliminasi dari 422 tim yang terdaftar sekarang,
+[0:17:31] kita akan seleksi hingga menjadi top 24 penang tahap pertama.
+[0:17:38] Kemudian ketika sudah kita tentukan 24 terbaik,
+[0:17:42] Kita akan masuk ke top 24 semifinal round,
+[0:17:46] gimana nanti akan ada seri mentor sip selanjutnya yang lebih fokus terkait teknikal
+[0:17:51] dan juga bagaimana membuat bisnis startup
+[0:17:53] dan bagaimana membuat proposal bisnis yang sesuai dengan standard investment.
+[0:17:58] Jadi nanti teman-teman bisa belajar lebih banyak terkait itching
+[0:18:03] dan nantinya bekal informasi tersebutlah,
+[0:18:07] bekal ilmu tersebutlah yang nanti akan menjadi sebuah pedilayan Gita Hub kedua.
+[0:18:11] Nanti teman-teman bisa mempersiapkan diri untuk membuat sebuah video submission
+[0:18:17] di mana video itu related kepada bisnis proposal yang teman-teman sapit di tahap pertama.
+[0:18:24] Tapi nanti karena tahap pertama sudah lelos nih, kemudian mendapatkan mentorship.
+[0:18:29] Nah nanti setelah mentorship ini lah teman-teman bisa improving the proposal
+[0:18:33] dan juga nantinya bisa menjalani presentasi lebih matang lagi.
+[0:18:37] Nanti ketika kami sudah tentukan 12 terbaik dari 24,
+[0:18:43] kita akan jadwalkan untuk live Q&A bersama One in Gauge
+[0:18:47] dan juga beberapa strategi Sparner untuk mendapatkan penjurian selanjutnya.
+[0:18:51] Dan nantinya setelah sudah dilaksanakan rakan acara untuk di tahap kedua,
+[0:18:57] barulah kita akan tentukan 6 team terbaik untuk menjalani proses ke tahap 3,
+[0:19:03] yaitu Hacket and Day Protograin Final.
+[0:19:06] jamanan nanti dilaksanakan di Jakarta dan BSD untuk menjelani mentor SIP selanjutnya
+[0:19:12] untuk mempelajari bagaimana untuk integrasi dengan Metabasis Agent,
+[0:19:17] kemudian bagaimana membuat WhatsApp Business Solutions,
+[0:19:19] dan kemudian juga nanti teman-teman bisa melakukan demonstrasi terkait
+[0:19:23] proposal yang sudah dilaksanakan di fase 1, kemudian persentasi yang
+[0:19:27] diimprovide di tahap kedua, kemudian di fase 3 lah membuat sebuah prototipe.
+[0:19:31] Prototype. Jadi teman-teman di tahap 1 dan tahap 2 itu belum perlu
+[0:19:35] membuat sebuah produk ready atau MVP itu belum perlu karena nantinya
+[0:19:40] dilaksanakan di fase 3 dimana teman-teman akan dikasih akses
+[0:19:44] business agent supaya nanti solusi yang kalian rencanakan di tahap 1
+[0:19:50] dan tahap 2 itu bisa lebih bagus lagi nantinya.
+[0:19:53] Dan nanti dari fase 3 akan kita tentukan 6 terbaik dari,
+[0:19:58] Dari top 6 kita akan lakukan scoring dan nanti untuk masuk ke fase selanjutnya itu pitching day
+[0:20:04] untuk mendapatkan penjurian dari beberapa strategic partner,
+[0:20:09] termasuk bisnis user dari use case yang teman-teman develop nantinya.
+[0:20:14] Kita akan breakdown satu-satu terkait fase yang pertama.
+[0:20:19] Nanti di fase pertama kita akan laksanakan hari ini,
+[0:20:23] yang waktu hari ini kita sedang berada di tahap 14 Desember,
+[0:20:26] yaitu kick-off program dan nanti akan dari AIB akan menjelaskan terkait
+[0:20:31] presentation formatnya, proposal akan seperti apa.
+[0:20:34] Kemudian nanti juga teman-teman bisa menjalani mentorship selanjutnya
+[0:20:39] melalui sama di zoom juga online.
+[0:20:42] Pada besok hari jam 4 untuk menjalani business mentorship
+[0:20:45] dari Presiden Diretor Alfa Nuggets, Bapak Steven Shee,
+[0:20:49] dimana nanti teman-teman bisa tahu lebih dalam terkait
+[0:20:53] marketing business trends di Indonesia, dan juga marketing funnel
+[0:20:56] of Indonesian customer. Jadi dari mentorship besok, lebih fokus terkait.
+[0:21:01] Sekarang itu teknologi dan marketing itu seabat-abat apa sih?
+[0:21:05] Dari dulu pakai surat, pakai e-mail, atau bahkan sekarang pakai
+[0:21:09] telepon, sekarang semuanya pakai WhatsApp dan berintegrasi dengan EI.
+[0:21:12] Nah nanti, hopefully dari mentorship yang besok diletak sanakan
+[0:21:16] bersama Pak Sivanshi di Presiden Derato Ofan Engage.
+[0:21:19] Hopefully teman-teman bisa dapat gambaran, kira-kira
+[0:21:22] Teknologi itu sudah secanggih apa jaman sekarang.
+[0:21:25] Nah nantinya besoknya lagi 16 Desember kita akan lakukan Tech Manager Shift
+[0:21:30] dimana representatif dari Meta akan menjelaskan terkait customer engagement via WhatsApp
+[0:21:35] dan juga Metabasis Agent Features and Use Case.
+[0:21:39] Jadi, hopulih nanti teman-teman bisa lebih paham lagi terkait WhatsApp ini
+[0:21:45] sepowerful apa untuk mendukung bisnis dan juga nanti untuk penggunaan Metabasis Agent
+[0:21:51] dimana salah satu teknologi yang kita akan ekspload bareng-bareng,
+[0:21:55] itu seperti apa nanti dijelaskan oleh tim dari META.
+[0:22:01] Kemudian ketika sesi Tech Mentorship
+[0:22:04] dan Business Mentorship ini sudah berlangsung,
+[0:22:07] kita akan laksanakan Open Business Use Case Selection.
+[0:22:11] Jadi teman-teman nanti bisa scan.
+[0:22:14] Nanti, btw, PDF ini akan kami share ke grup.
+[0:22:18] Jadi nanti ketika teman-teman udah tau martek Indonesia itu seperti apa.
+[0:22:23] Kemudian juga hari ini kita akan jelaskan disnisius casnya seperti apa yang teman-teman bisa pilih.
+[0:22:28] Kemudian dari Meta juga akan menjelaskan WhatsApp itu fiturnya apa saja yang bisa di explore dan MetaBasis Agent seperti apa use casnya.
+[0:22:36] Nanti teman-teman bisa pilih dua dari pilihan use case yang teman-teman tertarik.
+[0:22:43] Nanti bisa submit melalui formulier di sini, nanti teman-teman bisa pilih dua use case
+[0:22:49] dan jelaskan kira-kira kenapa teman-teman pilih use case tersebut.
+[0:22:53] Nah nantinya pada tanggal 17 Desember jam 12 yang kita akan umumkan teman-teman itu
+[0:23:00] dapat use case yang seperti apa.
+[0:23:02] Misalnya tim aku mendatar punya dua use case yang tertarik,
+[0:23:08] satunya dari Excel Smart yang kedua itu dari sinarama sekuritas.
+[0:23:12] nanti masing-masing tim akan menjelaskan kenapa pilih USCASE tersebut, nanti pada tahun 17 Desember,
+[0:23:19] barulah diumumkan teman-teman itu valid dan di-assign untuk USCASE yang bisnis seperti apa.
+[0:23:26] Jadi nanti setelah kita desai 17 Desember, kita akan open untuk submission sampai akhir tahun,
+[0:23:35] 3-1 Desember jam 12 malam tahun baru.
+[0:23:39] Jadi nanti teman-teman bisa submit melalui website yang teman-teman laksanakan
+[0:23:44] pada saat pendaftaran kemarin, itu bisa pake website yang sama.
+[0:23:48] Cuma nanti sudah diubah untuk proposal submission.
+[0:23:52] Jadi teman-teman bisa masukin proposal teman-teman di sana.
+[0:23:55] Dan nanti pada tanggal 10 Januari kita akan laksanakan announcement
+[0:23:58] untuk 24 tim terbaik untuk tahap selanjutnya.
+[0:24:03] Ini nanti semifinal round, kita untuk top 24 yang menang, akan menjalani series of mentorship kembali,
+[0:24:13] akan dijelaskan terkait plafon one-inch itu seperti apa, karena nantinya bisa menjadi inspirasi
+[0:24:19] untuk pembuatan prototype, dimana nanti ot kita bikin prototype,
+[0:24:25] usikasi udah matang, kemudian butuh prototype yang seperti apa, nanti kita bisa diskursi.
+[0:24:29] terlalu lebih lanjut terkait di Mentorship Technical Introduction by One In Each.
+[0:24:34] Burunya juga nanti dari...
+[0:24:36] ...Easvengers juga akan jelaskan terkait Mentorship, terkait Scale Up Your Startup...
+[0:24:40] ...gimana teman-teman kan udah berlima nih.
+[0:24:42] Jadi nanti kita akan guide teman-teman untuk...
+[0:24:44] ...oh kalau mau dibikin Startup sekalian ini seperti ini loh...
+[0:24:48] ...kemudian cara-caranya apa aja yang harus dilaksanakan...
+[0:24:51] ...kemudian apa aja menjadi Concern itu bisa di lakukan Mentorship di...
+[0:24:55] ...BuyEasvengers di Martec Mentorship yang kedua.
+[0:24:59] Kemudian yang ketiga yang paling menarik, yang tidak kalah menarik juga,
+[0:25:02] ada presentasi dan mentorship terkait bisnis model canvas dan pitching methodology dari SMDV
+[0:25:09] dimana informasi dan seluruh rangkaian mentorship kali ini yang di tahap kedua
+[0:25:14] akan menjadi sebuah cikal bakal teman-teman membuat proposal business presentation di masa kedua.
+[0:25:21] Yaitu seluruh informasi ini teman-teman bisa godok lagi proposal yang sudah di lelastan di tahap satu,
+[0:25:26] Kemudian belajar lagi nih terkait introduction technicalnya,
+[0:25:31] kemudian juga bagaimana membuat startup,
+[0:25:33] bagaimana juga membuat persentasi bisnis
+[0:25:36] di mana nanti akan dilaksanakan video submission
+[0:25:40] melalui YouTube upload.
+[0:25:42] Tapi ini yang versi anlistit aja nggak perlu di publik.
+[0:25:46] Jadi nanti teman-teman bisa submit linknya ke form selanjutnya.
+[0:25:51] Dan nanti video submission ini dari 24 team yang menang
+[0:25:55] nanti akan diseleksi ke Bali untuk menetupkan top 12
+[0:26:00] dimana top 12 ini akan menjalani Q&A live presentation.
+[0:26:05] Nanti teman-teman akan dikasih form untuk booking jadual,
+[0:26:11] kira-kira teman-teman bersedihannya kapan untuk dirakkanakan Q&A presentation-nya.
+[0:26:16] Kemudian dari live presentation ini kita akan nilai,
+[0:26:19] kemudian kita tentukanlah top 6 terbaik untuk menjalani tahap selanjutnya.
+[0:26:29] Oke, nah ini yang tidak kalah menarik tahap ke-3,
+[0:26:33] gimana teman-teman akan menjalani Hackathon Day bersama-sama secara offline
+[0:26:38] untuk Road to Grand Final di Jakarta dan BSD.
+[0:26:42] Jadi nanti untuk mentorship dan Hackathon Day kita akan bagi 2 menjadi 2 hari.
+[0:26:49] Dan nanti kita akan lasan-lasan teknikal mentorship di kantor Meta di Jakarta
+[0:26:55] nanti terkait WhatsApp dan Moetha Business Agent akan dipersentasikan
+[0:26:59] oleh One In Case dan Netel.
+[0:27:00] Dan nanti setelah sesi mentor-visi selesai,
+[0:27:03] kita akan menjalani Hackathon Day di Garuda SparkBSD
+[0:27:06] dimana nanti teman-teman bisa mendevelop sebuah prototipe
+[0:27:10] dan diskusi di sana dan membuat sebuah prototipe yang
+[0:27:14] dengan bagus karena nantinya juga kita akan serahkan
+[0:27:19] Metabasis Agent API,
+[0:27:21] dimana nanti teman-teman bisa explore use case yang sudah
+[0:27:23] digodok di fase pertama,
+[0:27:26] kemudian dipersentasikan ke tahap kedua,
+[0:27:28] kemudian di tahap 3 ini lah bagaimana teman-teman bisa membuat sebuah strategi
+[0:27:33] dari strategi yang absurab kemudian di implementasi menjadi sebuah sistem prototype
+[0:27:38] yang bisa didemokan nantinya. Nanti ketika sudah dijalani di Vas 3 kita akan tentukan
+[0:27:45] mana scoring-nya seperti apa, gimana nanti di tahap 4 kita akan naksanakan
+[0:27:50] presentation demo di Jakarta juga, kita akan dijurikan oleh One-Elector Percentati
+[0:27:57] dari Meta, DSS, SMDV, dan juga beberapa seperti jika partner pelainnya.
+[0:28:04] Dan ini sesi selanjutnya, yaitu yang ditunggu-tunggu oleh teman-teman,
+[0:28:09] yaitu bisnis use case yang kira-kira cocok sama teman-teman itu seperti apa.
+[0:28:15] Dan, by the way, teman-teman bisa yang sebuah akur reminder,
+[0:28:19] create line untuk submit use case yang dipilih teman-teman itu hingga tanggal
+[0:28:26] Tadi tanggal 17, sampai tanggal 16 tengah malam ya, teman-teman bisa pilih dua di antara use case yang tersedia,
+[0:28:35] nanti tanggal 17 jam 12 jam, kita akan ngumukan teman-teman itu di assign untuk use case yang seperti apa.
+[0:28:44] Nah ini sebagai gambaran untuk di WhatsApp,
+[0:28:47] Gimana nanti topik inilah juga menjadi topik Mark Tech Mentorship
+[0:28:54] di tangga 16 bersama Meta,
+[0:28:56] gimana ini adalah gambaran customer engagement look melalui WhatsApp.
+[0:29:02] Jadi sekarang kan dari WhatsApp sudah bisa melakukan sebuah use case
+[0:29:06] yang sangat-sangat powerful,
+[0:29:08] gimana sekali teman-teman sub-mit data ke WhatsApp,
+[0:29:12] selamanya lah akan menjadi customer loyal sebuah brand.
+[0:29:16] Nah, ini adalah flow yang teman-teman bisa belajarin,
+[0:29:19] gimana untuk discovery, untuk product launching atau promotion bisa melalui WhatsApp.
+[0:29:24] Kemudian product question kita bisa tanya jawab melalui WhatsApp,
+[0:29:28] kemudian juga nanti untuk beli bisa melalui WhatsApp,
+[0:29:32] kemudian delivery dan lain-lain,
+[0:29:34] sehingga sampai beli kembali dan customer service bisa melalui WhatsApp.
+[0:29:37] Jadi semuanya sudah bisa menggunakan WhatsApp untuk customer engagement channel
+[0:29:42] dimana yang bisa kita improves juga menggunakan Metabasis Agent.
+[0:29:46] Nah ini adalah Metabasis Agent,
+[0:29:50] dimana yang satu-dua tahun ke belakang itu kita lakukan secara manual,
+[0:29:56] kita bisa lakukan secara otomatis menggunakan Metabasis Agent,
+[0:30:00] dimana teman-teman bisa exploring Metabasis Agent ini,
+[0:30:05] kabilitasnya secanggi apa?
+[0:30:07] Karena yang sudah ada di Metabasis Agent, mereka sudah punya guidance
+[0:30:10] Untuk MetaBizizian ini, use-case-use-case inilah yang bisa dilaksanakan dan sudah bisa valid,
+[0:30:16] teman-teman bisa coba untuk membuat prototipenya.
+[0:30:19] Tapi lagi-lagi jangan terpaku sama apa yang sudah di-develop oleh Meta.
+[0:30:24] Karena semakin kreatif teman-teman, semakin kompleks use-case yang teman-teman develop nantinya,
+[0:30:29] itu semakin tinggi juga penilaian di Meta Dolanjuri.
+[0:30:33] Jadi untuk yang sekarang MetaBizizian sudah bisa customer support dan automation
+[0:30:37] ketika customer tanya jawab itu bisa menggunakan chatload di WhatsApp
+[0:30:45] dengan powered by Metabasis Agent.
+[0:30:47] Kemudian untuk membuat chatload, kemudian juga membuatan booking,
+[0:30:53] kemudian belanja conversational commerce,
+[0:30:56] itu juga bisa menggunakan WhatsApp dan Metabasis Agent.
+[0:30:59] Kemudian untuk proses-proses lainnya seperti marketing,
+[0:31:04] kemudian juga pengiriman OTP
+[0:31:06] dan juga informasi dan notifikasi, dan juga ketika teman-teman mau belanja dan update penjualan atau tracker paket itu bisa juga menggunakan WhatsApp.
+[0:31:22] Jadi nanti ini adalah sebuah use case yang teman-teman bisa explore.
+[0:31:25] Terkait bisnis use case yang nanti teman-teman akhirnya pilih, itu hopefully bisa related to capability metabasis sedgen yang disini.
+[0:31:33] Tapi lagi-lagi jangan terpaku untuk use-case-nya seperti ini, tapi semakin kompleks, semakin detail, semakin powerful use-case
+[0:31:42] yang teman-teman develop itu penyelainya juga semakin tinggi dari Meta Dewan Jury.
+[0:31:49] Kemudian nanti ini adalah use-case pertama dari Excel Smart.
+[0:31:53] Jadi Excel Smart ini punya sub-business unit namanya Estabis.
+[0:31:57] Estabis ini adalah produk atau platform baru dari mereka,
+[0:32:02] dimana Excel Smart mempunyai platform B2G teman-teman dari small business,
+[0:32:09] dari UNKM, bahkan SAP EM.
+[0:32:10] Enterprise itu bisa belanja produk-produk digital dan produk fisikal seperti Sincart melalui website dari Estarist by Excel Smart.
+[0:32:19] Jadi mereka punya pen points bagaimana ya untuk gather B2B yang skala dari kecil menengah tingkat atas itu bisa paham terkait produk digital.
+[0:32:33] Apalagi yang very-very challenging untuk UMKM yang belum go digital itu bagaimana kita membuat sebuah campaign,
+[0:32:40] bagaimana membuat sebuah solusi sehingga pelaku bisnis kecil menengah ini bisa paham menggunakan produk digital dari Estabis.
+[0:32:49] Mereka itu punya produk seperti Zoom, punya produk Gajihap dan lain-lain di mana produk-produk digital ini bisa meningkatkan kualitas
+[0:33:00] dari operasional bisnis mereka masing-masing.
+[0:33:03] Jadi teman-teman bisa explore kira-kira,
+[0:33:05] oh, lakukan survei dulu boleh, lakukan resek dulu boleh,
+[0:33:10] atau mungkin juga ada reset-reset yang sudah teman-teman kembangkan,
+[0:33:14] itu bisa juga menjadi bahan pembuatan proposal ini.
+[0:33:18] Jadi bagaimana ketika kita membuat sebuah produk,
+[0:33:22] memiliki sebuah produk yang dijual kepada UMKM,
+[0:33:26] dijual kepada bisnis yang kecil menengah,
+[0:33:29] itu seperti apa pendekatannya.
+[0:33:31] Dan nanti bagaimana WhatsApp yang dipoward oleh Metabasis Agent
+[0:33:35] bisa membantu teman-teman atau pelaku bisnis yang di skala kecil menengah
+[0:33:40] ini bisa terbantu dan paham dan mau belanja produk digital itu melalui WhatsApp.
+[0:33:46] Karena WhatsApp juga sudah memiliki kapal begita untuk sebagai e-commerce.
+[0:33:51] Jadi teman-teman bisa memberikan produk di sana, kemudian produk knowledge,
+[0:33:55] kemudian juga detail dan harga untuk cekot juga bisa melalui WhatsApp.
+[0:34:00] Nanti detailnya kita bisa serahkan product knowledge dari masing-masing brand
+[0:34:06] termasuk Self-Map kepada teman-teman apabila teman-teman sudah memilih
+[0:34:09] dan sudah kita assign pada tanggal 17 jam 12 jam nanti.
+[0:34:15] Kemudian ini use case yang kedua,
+[0:34:17] dimana kita kerjasama juga dengan moral republic dan moral republic adalah
+[0:34:23] punya beberapa produk di antaranya adalah MyRepublic by MorarRepublic.
+[0:34:29] Jadi MyRepublic ini adalah Internet Service Provider
+[0:34:33] dimana teman-teman pasti udah paham untuk penggunaan Wi-Fi,
+[0:34:38] kemudian juga mereka punya produk baru yaitu MyRepublic Air
+[0:34:41] dimana teman-teman gak perlu mengandalkan fiber optik untuk punya internet.
+[0:34:47] Namasalahnya untuk pen points mereka, ketika ada user yang memang
+[0:34:54] lagi darurat, complain, tapi kan bisa jadi proses pelaporan itu akan tanjang.
+[0:35:02] Nah nanti use case yang dibutuhkan adalah bagaimana WhatsApp dan Metabasis Agent ini
+[0:35:07] bisa improving escalasi ke live agent.
+[0:35:12] Jadi kan live agent kan manusia yang kwantitinya ada terbatas gitu.
+[0:35:17] Misalnya dari mayra publik ini hanya punya 10 live agent contohnya.
+[0:35:22] Tapi ternyata yang melakukan complaint itu ada 100.
+[0:35:26] Nah bagaimana metabasis agent ini bisa membantu para pelanggan-pelanggan yang complaint ini
+[0:35:33] supaya di ajak kubrol dulu deh nanti bisa barulah dibantu ke live agentnya sudah lebih detail.
+[0:35:41] Jadi, udah tau lokasinya gimana, problemnya apa, produk yang digunakan apa, kemudian kira-kira solusinya itu bisa dihandel oleh AI
+[0:35:53] atau harus dibantu oleh Human Agent. Jadi nanti teman-teman bisa explore lagi nih, kira-kira useCase-nya nanti akan seperti apa.
+[0:36:02] Kemudian untuk GWS Wellness, mereka punya produk salap kesehatan
+[0:36:09] dimana salap kesehatan ini sangat bagus dan bisa dapercaya untuk mengobati luka
+[0:36:19] yang luka bakar dan lain-lain untuk bahkan juga bagian intim dari kewanitaan.
+[0:36:25] Jadi bagaimana teman-teman bisa memberikan sebuah edukasi kepada customer
+[0:36:31] bagaimana terkait penggunaannya, kemudian apabila pengguna punya luka bakar yang seperti apa,
+[0:36:39] itu bisa dikirim fotonya, kemudian AI agent ini bisa menganalisis jenis lukanya itu seperti apa.
+[0:36:47] Jadi nanti si AI ini bisa memberikan jawaban secara valid,
+[0:36:52] oh luka yang seperti ini bisa pakai produk yang seperti ini.
+[0:36:56] Jadi nanti AWS Wellness chatbotnya bisa memberikan product recommendation kepada penggunaan masing-masing.
+[0:37:02] Jadi nanti teman-teman bisa pelajari produknya terledahulu kira-kira produknya ini,
+[0:37:07] produk ini cocok untuk kendala Luka yang seperti apa.
+[0:37:12] Jadi nanti ketika customer chat, itu CEI-nya udah punya jawaban,
+[0:37:18] oh Luka ini tuh cocoknya menggunakan produk yang nabic.
+[0:37:21] Jadi ini adalah use case yang dibutuhkan AWS Wellness.
+[0:37:26] Kemudian untuk senyap-senyap sirema sekuritas, mereka punya produk yaitu pembelian saham melalui platform sinarma sekuritas.
+[0:37:39] Nah, di mana WhatsApp ini sebagai perbentuan untuk menjalani proses onboarding.
+[0:37:46] Nah onboarding ini adalah proses pendaftaran pembuatan akun,
+[0:37:50] Tapi yang mereka alami sekarang, ketika kita minta TTP, kita minta data-data diri, itu kemudian terwasso juga NPWP,
+[0:38:02] fotonya itu sering kali burung. Jadi ketika dikirim ke WhatsApp itu burung, tapi nanti harus dikrosyek lagi-krosyek lagi-krosyek lagi, gitu.
+[0:38:09] Jadi bagaimana teman-teman membuat sebuah use case di WhatsApp dibantu oleh Metabasis Agent
+[0:38:16] supaya nanti ketika pendaftaran dan onboarding itu datanya sudah valid
+[0:38:21] dan mudah dikenali by system.
+[0:38:22] Jadi nanti bisa lebih entu-entu dari teman-teman,
+[0:38:26] oh, cara proses onboardingnya seperti apa?
+[0:38:29] Kemudian data apa saja yang harus dibutuhkan?
+[0:38:31] Kemudian compliance dari sekuritinya seperti apa?
+[0:38:37] Karena kan WhatsApp ini kan udah secure,
+[0:38:40] tapi bagaimana menjamin data itu tidak digunakan
+[0:38:45] OREPHA keluar.minc.nya harus di-encrypsi. Nah itu data-data seperti itu, proses-proses seperti itu lah ya.
+[0:38:51] teman-teman bisa explore lebih lanjut supaya nanti ketika membuat proposal dan prototype
+[0:38:55] bisa lebih meyakinkan lagi kepada bisnis user-nya.
+[0:39:02] Kemudian untuk multi-financing ARMAS, mereka punya program cicilan
+[0:39:08] berjangka dengan jaminan BPKB, kemudian juga jaminan mobil dan kendaraan dan lain-lain.
+[0:39:16] Mereka mendapatkan program secilan.
+[0:39:22] Nanti teman-teman bagaimana membuat sebuah use case untuk penagihannya supaya ketika dari bisnis user
+[0:39:31] memlakukan penagihan yang tadinya melalui SNS dan email tapi nggak dibaca.
+[0:39:36] Jadi kan tagihan itu jadi sulit dibayarkan kan.
+[0:39:40] Apabila menggunakan WhatsApp dan dipowat oleh MetaBusiness Agent,
+[0:39:45] bagaimana kita bisa memberikan sebuah broadcast reminder,
+[0:39:49] kemudian meminta atau dalam tanda kutip menagihkan kepada mereka
+[0:39:56] supaya mereka itu mau membayarkan sikilannya.
+[0:39:59] Jadi itulah use case yang bisa teman-teman ekspor
+[0:40:02] untuk menjualwap permasalahan dari Notifying Sinarmas.
+[0:40:06] Kemudian selanjutnya yang terakhir,
+[0:40:10] dises terakhir, yaitu dari Singintes,
+[0:40:13] Dimana SiminFest ini mebutuhkan mereka sudah punya aplikasi namanya SiminFest.
+[0:40:19] Jadi maksudnya si sinarmas sekuritas yang di depan itu juga punya aplikasi namanya SiminFest.
+[0:40:26] Jadi nanti dari aplikasi yang sudah ada kita bisa membuat sebuah useCase bagaimana kita membuat sebuah
+[0:40:37] Customer journey yang seamless sehingga user ketika insha aplikasi simimpest itu mudah.
+[0:40:43] Kemudian bagaimana kita meminta atau membuat sebuah kempen
+[0:40:47] sehingga user ini bisa top-up danar ke aplikasi simimpest
+[0:40:53] sehingga simimpest ini sebagai channel untuk pembelian saham.
+[0:40:57] Jadi ini adalah detail yang teman-teman bisa pelajari
+[0:41:01] untuk proses KYC dan juga proses acquisition
+[0:41:05] dan bahkan sebuah timpin untuk membuat mereka top-up, dana, dan pembelian saham di aplikasi Singin Pes.
+[0:41:16] Itu adalah sebuah use-case, 6 use-case yang kita teman-teman bisa pelajari terlebih dahulu
+[0:41:22] dan nanti ketika ada teman-teman tertarik use-case-nya, bisa submit ke form,
+[0:41:27] Reminder kita bisa open masing-masing ting, bisa memberikan dua pilihan
+[0:41:35] dan dijelaskan masing-masing pilihan itu kenapa tertarik pilihan tersebut.
+[0:41:40] Nanti kita akan review ke business user,
+[0:41:43] mereka itu, teman bisa di-assign ke business use case yang seperti apa.
+[0:41:50] Dan ini gambaran untuk scope of work dari proposal bisnis yang teman-teman akan laksanakan.
+[0:41:56] Jadi ini adalah WhatsApp di tengah-tengah ini adalah flow WhatsApp yang teman-teman akan develop
+[0:42:01] dan menggunakan WhatsApp Ecosystem di aplikasi WhatsApp API.
+[0:42:06] Nah nanti si use case-nya ini bisa terintegrasi dengan Metabasis Agent
+[0:42:11] dimana nanti API-nya kita akan open di tahap ketiga yaitu Hackathon Day.
+[0:42:16] Nanti bagaimana kita membuat sebuah campen dari tim yang sosial science bisa eksplor terkait
+[0:42:23] campennya akan seperti apa, sehingga nanti teman-teman dari customernya bisa masuk ke WhatsApp.
+[0:42:31] Nanti di WhatsApp akan dijalani proses sebuah customer engagement,
+[0:42:35] kemudian nanti reportnya akan seperti apa.
+[0:42:38] Nanti apabila teman-teman butuh data dummy, data dummy ini bisa teman-teman produksi secara mandiri.
+[0:42:45] Nanti bahkan juga untuk integrasi yang dibutuhkan itu teman-teman bisa bikin dami-daminya dulu saja, nggak apa-apa.
+[0:42:51] Jadi untuk prototapnya, very-very open, apabila menggunakan sistem AI Cloud,
+[0:42:59] CTPT atau Gemini atau whatever itu open, tapi nanti untuk main channel yang ada di WhatsApp,
+[0:43:06] yaitu pakai WhatsApp dengan MetaBusiness Agent.
+[0:43:08] Kemudian teman-teman bisa pelajari lebih lanjut terkait bisnis solusi di website whatsappbusiness.com
+[0:43:16] dimana nanti teman-teman bisa pelajari WhatsApp useCase itu apa aja sih
+[0:43:21] useCase-useCase-nya sebagai gambaran pembuatan proposal business nantinya.
+[0:43:27] Kemudian juga untuk tim developer juga bisa belajar bisnis integrasi dengan metabisisis agent
+[0:43:34] yukes-yukesnya tuh seperti apa melalui website yang tercantung.
+[0:43:38] Bonin juga tim developer juga bisa pelajari ciri-cira API, web hooks, error codes dan lain-lain ini,
+[0:43:44] data apa saja dibutuhkan bisa melalui WhatsApp Business untuk developers.
+[0:43:49] Jadi ini adalah sebuah gambaran yukes yang sudah terjadi.
+[0:43:52] Teman-teman bisa akses kembali ke website yang tadi aku yang show di sini.
+[0:43:57] Ini adalah contoh untuk penggunaan WhatsApp dengan MetaBusy Sejen.
+[0:44:01] Gimana teman-teman atau customer bisa cek dan nanti di basuh leai
+[0:44:05] Untuk solving requirement dari customer itu seperti apa?
+[0:44:09] Bisa tanya jawab dengan lain-lain
+[0:44:12] Kemudian untuk pembelian produk juga bisa melalui WhatsApp
+[0:44:16] Nanti dari customer bisa tanya jawab menggunakan leai
+[0:44:19] Kemudian juga nanti dari leainya bisa langsung kasih checkout link
+[0:44:24] melalui payment gateway atau aplikasi atau website
+[0:44:27] yang terintegrasi dengan Shopify atau O-Commerce atau lain-lain itu bisa juga nanti tergantung
+[0:44:34] ke teman-teman ngedesain customer flow-nya akan seperti apa.
+[0:44:39] Kemudian untuk reminder, misalnya product laundry ini sudah jadi,
+[0:44:43] laundry-nya silahkan diambil dan lain-lain ini bisa juga menggunakan metamesis agent.
+[0:44:48] Kemudian ini untuk data-data sensitif dan kode-kode dan PIN itu bisa juga sudah secure
+[0:44:54] menggunakan Whatsapp karena sudah verified dari ISO 27001.
+[0:45:00] Jadi untuk business-business atau use case yang related ke perbankan,
+[0:45:04] itu sudah bisa menggunakan Whatsapp.
+[0:45:08] Buat ini untuk pembelian produk, payment bisa inside di Whatsapp
+[0:45:13] dan terintegrasi dengan payment gateway atau landing page, payment juga bisa.
+[0:45:18] Ini apabila KYC, yaitu tadi yang foto KTP, foto wajah itu juga bisa
+[0:45:23] menggunakan WhatsApp terintegrasi dengan The DingPage yang teman-teman akan desain nantinya.
+[0:45:28] Kemudian juga ada fitur Formulir, kemudian untuk Payment juga bisa menggunakan WhatsApp.
+[0:45:34] Kemudian ini untuk produk, misalnya makanan, kita bisa send location,
+[0:45:39] apabila produknya sekuritas mau ketemu langsung, misalnya use case-nya ya.
+[0:45:46] atau untuk Moral Republic, kita butuh data rumahnya di mana,
+[0:45:52] lokasi Pinpoint-nya di mana itu bisa menggunakan fitur share location juga di WhatsApp.
+[0:45:56] Nanti teman-teman developer bisa tolong cek aplik
+[0:45:59] ke website yang tadi aku jelasin yang developer HUB,
+[0:46:03] itu bisa cek API apa saja yang dibutuhkan, itu bisa cek di sana.
+[0:46:08] Kemudian terintegrasi dengan landing page juga bisa melalui WhatsApp.
+[0:46:11] Dan teman-teman untuk campaign partisi-partisi yang seperti Tuibon yang aku sempat mention di group,
+[0:46:19] itu silakan teman-teman berpartisi-partisi banyak-banyaknya karena data campaign atau submission itu akan mengkaruhi
+[0:46:27] penilaian keaktifan teman-teman sebagai kompetisi di tahap pertama,
+[0:46:32] Gimana ketika teman-teman veri aktif, proposalnya bagus,
+[0:46:35] nah itu menjadi nilai tambah untuk kami meloloskan teman ke tahap selanjutnya.
+[0:46:40] Baik, kita move ke SESIS selanjutnya dari Bata Indra Purnama
+[0:46:47] Deputil 5 Begdang Akademik dan Reset Memilifasi dari ID
+[0:46:50] untuk menjelaskan bisnis proposal format.
+[0:46:53] Silahkan Bata Indra.
+[0:46:54] Iya, baik. Terima kasih, Mas Indra juga.
+[0:46:58] Iya, selamat datang.
+[0:47:00] Iya, ya sama sorry teman-teman semuanya, saya singkat saja ini akan menjelaskan
+[0:47:06] bagaimana format dokumen yang kita harapkan bisa disakit sama teman-temannya.
+[0:47:10] Boleh, next, Mas?
+[0:47:12] Jadi nanti teman-teman diminta untuk menyampaikan dokumen ya,
+[0:47:18] jadi bukan dalam bentuk presentasi, tapi dalam bentuk dokumen ya,
+[0:47:23] yang nanti di convert ke PDF.
+[0:47:24] Jadi terserah teman-teman apakah mau menyiapkannya dari Google Docs,
+[0:47:28] atau dari kanfa atau dari Microsoft Office gitu ya, tapi nanti dikonfernya ke PDF.
+[0:47:35] Tapi bukan dalam format presentasi ya, tapi dalam format dokumen.
+[0:47:39] Dan mengapa? Karena kami menginginkan adanya analisis dan juga deskripsi yang lebih jelas.
+[0:47:47] Takutnya kalau hanya dijelaskan dalam dokumen presentasi,
+[0:47:50] kadang-kadang itu gak sulit untuk ditangkap.
+[0:47:53] Setidaknya tidak sambil di presentasi kan, gitu ya.
+[0:47:56] Tapi kan kalau dokumen kita bisa baca.
+[0:47:58] Nah, proposal-nya sendiri itu harapannya tidak terlalu panjang dan tidak bertih-tih-tih,
+[0:48:04] jadi cukup sampaikan yang perlu perlu saja dan langsung tujuh poin, gitu ya.
+[0:48:08] Tapi tetap deskriptif.
+[0:48:10] Jadi kita harapkan maksimal 10 halaman itu di luar cover dan juga di luar lampiran.
+[0:48:17] Jadi kalau ada data-data pendukung yang menurut teman-teman itu perlu diketahui oleh juri,
+[0:48:22] itu bisa dilampirkan dalam bentuk lampiran ya.
+[0:48:25] di bagian lambirannya, bukan di bodi utamanya.
+[0:48:29] Nah, sedangkan bodi utamanya sendiri ini ada 7 bagian.
+[0:48:33] Yang pertama adalah execute summary, lalu yang kemudian yang kedua adalah
+[0:48:37] problem statement dan market opportunity, yang ketiga adalah
+[0:48:41] strategic solution, tentunya manfaatkan meta-business agent.
+[0:48:45] Lalu yang keempat adalah target persona dan user journey blueprintnya.
+[0:48:49] Yang kelima adalah technical visibility dan ekosistemasi
+[0:48:53] yang terkenal adalah Simnus, KutuMarket, dan customer journey
+[0:48:57] yang ke-7 adalah bisnis Intec atau KPI-nya.
+[0:48:59] Nanti kalau ada data-data pendupung yang perlu dijelaskan,
+[0:49:03] karena kalau disampaikan di-bouldingnya nanti terlalu panjang,
+[0:49:07] dan berpotensi untuk lebih dari 10 halaman nanti bisa ditaruh di bagian kebelatan,
+[0:49:11] itu adalah attendix-nya.
+[0:49:13] Jadi kurang lebih, hanya ini saja yang kita minta.
+[0:49:16] Mungkin saya akan jelaskan sedikit dulu dari masing-masing bagian ini.
+[0:49:20] Eksekutif Summary itu kurang lebih adalah ringkasan.
+[0:49:24] Nah karena ringkasan, maka teman-teman disarankan untuk membuat bagian ini belakangan.
+[0:49:31] Jadi meskipun ditaruhannya di bagian depan, tapi teman-teman tulisnya menulis bagian 1 waktu eksekutif Summary
+[0:49:38] itu ketika teman-teman sudah menulis bagian 2 sampai 7.
+[0:49:43] Karena namasaranya adalah ringkasan.
+[0:49:46] Lalu, nomor 2, problem statement, kami ingin mengatahui kira-kira ada permasalahan apa yang dihadapi oleh bisnis-bisnis tadi,
+[0:49:54] sesuai dengan challenge atau konteks yang tadi sudah, atau bisnis-bisnis ya, yang tadi sudah disampaikan oleh Mas Indra,
+[0:50:03] Indra yang lebih mudah ya, V. Indra yang lebih tua.
+[0:50:05] Lalu, mungkin bisa juga dijelaskan bagaimana potensi pasarnya,
+[0:50:10] melapai itu dibutuhkan seberapa besar itu nanti akan bermanfaat,
+[0:50:15] lalu kemudian luang penggunaannya seberapa besar nanti dijelaskan di situ.
+[0:50:20] Jadi di bagian nomor dua ini adalah teman-teman harus hormulasikan
+[0:50:24] ada permasalahan apa, ada kebutuhan apa,
+[0:50:28] dan kurang lebih berapa besar kebutuhan tersebut.
+[0:50:30] Dan juga bagaimana permasalahan itu cocok untuk di atasi oleh EI yang ada di WhatsApp.
+[0:50:38] Lalu bagian yang ketiga, strategic solution.
+[0:50:42] Nah di sini teman-teman jelaskan terhadap permasalahan yang ada di bagian sebelumnya,
+[0:50:47] teman-teman memikirkan solusinya itu seperti apa.
+[0:50:51] Nah tentunya di sini teman-teman bisa sampekan fitur-fiturnya apa saja,
+[0:50:56] fungsionalitasnya apa saja dari solusi yang teman-teman ciptakan,
+[0:51:00] tapi jangan lupa jelaskan juga value proposition ya.
+[0:51:04] Jadi jangan melulu bicara soal fitur dan teknologi, tapi juga teman-teman harus jelaskan apa manfaat dari fitur dan fungsinialitas tersebut bagi user-nya, bagi si bisnisnya.
+[0:51:16] Apakah misalkan meningkatkan kualitas pencet langgan atau meningkatkan respon, times-nya, apapun.
+[0:51:26] Nah ini kita harus jelaskan apa benefit-nya.
+[0:51:30] Berikutnya kita bicara target persona dan user journey-nya.
+[0:51:35] Nah di sini kita lihat kita deep dive lagi dari sisi problems.
+[0:51:39] Di bagian kedua, kita sudah sebutkan ada permasalahan.
+[0:51:42] Nah permasalahan itu secara spesifik dihadapi oleh siapa?
+[0:51:46] Nah kita bicara target persona nih.
+[0:51:48] Target persona ini bisa dua nanti ya, bisa orang dari sisi customer-nya
+[0:51:52] bisa juga apa tugas atau pegawai dari sisi perusahaannya.
+[0:51:56] karena kan suatu saat mungkin tidak selamanya akan ditangani oleh AI atau oleh agent,
+[0:52:05] tapi pada suatu saat mungkin juga harus ditindakkan GT oleh pegawainya, restafnya,
+[0:52:10] itu juga digilaskan siapa staklian terlibat.
+[0:52:13] Lalu berikutnya ada user journey, user journey itu adalah menjelaskan tahapan-tahapan prosesnya.
+[0:52:20] Misalkan pertama kali user menghubungi kontak center atau menghubungi perusahaan,
+[0:52:26] lalu kemudian atau sebelumnya mereka terlebih dahulu memberi barang,
+[0:52:30] lalu kemudian ada sesuatu dengan barang yang dia beli,
+[0:52:33] kemudian dia harus menghubungi kontak center dan seterusnya-seterusnya
+[0:52:37] sampai isu tersebut selesai atau kebutuhannya sudah terpenuhi.
+[0:52:41] Nah, itu kemudian dijelaskan.
+[0:52:43] Di sebagian jurni itu mungkin ada yang melibatkan telangganya
+[0:52:47] datang ke lokasi fisik dari keusahannya.
+[0:52:50] Kemudian di tahap tertentu dia berhadapan dengan agent otomatis melalui WhatsApp.
+[0:52:55] di tahapan berikutnya mungkin dia akan ditangani langsung oleh pergaulainya,
+[0:52:59] nah itu juga mesti dijelaskan.
+[0:53:00] Masih apa yang menangani nya di tahap mana dan seterusnya, gitu ya.
+[0:53:04] Perlu juga di demifikasi nanti,
+[0:53:05] kira-kira di masing-masing tahapan tersebut ada isu atau permasalahan apa saja, gitu ya.
+[0:53:10] Itu adalah untuk...
+[0:53:10] mempertajam problem statement-nya tadi.
+[0:53:14] Nah berikutnya, nomor 5, ini adalah
+[0:53:16] mempertajam dari nomor 3.
+[0:53:19] Nomor 3, teman-teman sudah menjelaskan solusinya seperti apa.
+[0:53:22] Nah nomor 5 ini kita harapkan teman-teman bisa bahas
+[0:53:26] cara di teknis gitu ya, teknologi stack-nya seperti apa.
+[0:53:29] Integrasi dengan apa, teknologi stack-nya yang dari MEPA seperti apa gitu ya.
+[0:53:34] Lalu kemudian konfigurasinya seperti apa dan strusinya.
+[0:53:38] Nah, jadi disini kita harapkan teman-teman bisa mengkaji cara lebih teknis,
+[0:53:44] bagaimana solusi tersebut dapat dikembangkan dengan manfaatkan teknologi-teknologi yang sudah disediakan oleh meta,
+[0:53:50] dan juga mungkin ada bagian-bagian tertentu yang akan di-develop secara mandiri oleh teman-teman.
+[0:53:55] Nah, itu arsitekturnya seperti apa? Dijelaskan dalam bentuk diagram.
+[0:54:00] Jadi, nah ini juga tips ya, jadi perlu digabungkan antara deskripsi yang narratif gitu ya, dengan diagram.
+[0:54:08] Jadi jangan sampai kalau hanya narratif, deskripsi saja kan kita sulit untuk mengdayangkan nih.
+[0:54:15] Tapi kalau didukung sama diagram itu akan lebih menjelaskan.
+[0:54:17] Berikutnya adalah Goto Market dan juga Customer Journey-nya.
+[0:54:21] Jadi bagaimana nanti teman-teman akan mengimplementasikan ini gitu ya, MVP-nya seperti apa,
+[0:54:27] lalu kemudian bagaimana mengkampanyekan ini kepada pelanggan,
+[0:54:32] lalu kemudian bagaimana tahapan implementasi dari MVP sampai ke skala penuhnya.
+[0:54:38] Karena kadang-kadang kita mengikirkan ada satu solusi yang ternyata itu sangat kompleks.
+[0:54:44] Jadi kalau untuk diimplementasi itu mungkin waktu yang panjang.
+[0:54:47] Nah, kalau solusi yang dibutuhkan waktu yang panjang tadi,
+[0:54:51] kalau kita tidak atur tahapan implementasi,
+[0:54:53] yang itu resiklenya akan sangat besar.
+[0:54:55] Jadi teman-teman di sini ditinginta untuk dapat memikirkan bagaimana tahapan implementasi yang resikonya tidak besar atau nanti dapat menekan resikonya
+[0:55:04] dan juga memastikan user itu bisa migrasi dengan smooth.
+[0:55:10] Misalkan pegawai semula tidak menggunakan tools ini, lalu kemudian tiba-tiba harus pakai tools ini,
+[0:55:15] nah itu gimana mempertimbangkan apa migrasinya atau adaptasinya.
+[0:55:20] Dan yang terakhir kita ingin bagaimana teman-teman dapat mengepur manfaat dari surusi tersebut bagi bisnisnya.
+[0:55:27] Tentunya manfaat bisnisnya ada yang finansial, ada yang non-finansial.
+[0:55:31] Kalau finansial itu gampang sekali kita ngepurnya, misalkan jumlah pembeliannya meningkat, atau jumlah pelangganya meningkat.
+[0:55:39] Kita bisa mengingkurnya langsung dalam bentuk kekutia.
+[0:55:42] Untuk hal-hal yang non-finansial, misalkan kualitas penanganan dan guan, misalkan kayak gitu ya.
+[0:55:49] atau peningkatan kualitas hubungan pelanggan.
+[0:55:53] Nah itu sebisa mungkin dikawantifikasi menjadi angka-angka finansial.
+[0:55:58] Tidaknya nanti pada akhirnya juri dapat menilai ini manfaatnya besar atau tidak
+[0:56:02] ketika kita sudah konversi ke angka finansial.
+[0:56:05] Lalu tadi yang bagian terakhir, appendix itu kalau
+[0:56:08] tadi perhitungannya atau data-data tenukung itu teman-teman bisa antirkan di appendix.
+[0:56:15] Oh ya, disini tentunya kita bukan hanya formulasi ide ya, kita juga harapkan teman-teman sudah sedikit melakukan validasi.
+[0:56:24] Jadi kalau ada problem statement, itu bukan hanya sebuah asum atau hipertesis, tapi teman-teman diharapkan di bagian empat target persona,
+[0:56:32] itu teman-teman melampirkan juga atau menghidupkan juga apa, apa bukti validasinya ya.
+[0:56:38] Misalkan apakah teman-teman sudah melakukan interview, interview-nya ke siapa, atau melakukan reset,
+[0:56:43] Yus research, Yus researchnya untuk siapa itu juga kalau ada, itu akan tentunya akan lebih dihargai nanti ya.
+[0:56:50] Jadi kurang lebih itu ya kalau format proposalnya, saran saya meskipun sekarang jaman ya.
+[0:56:55] Kindari menggunakan AI dalam nyesun ini. Karena juri juga akan sangat dapat melihat mana yang original, mana yang tidak.
+[0:57:04] Karena disini juga tentunya teman-teman kan dalam konteks belajar ya. Jadi usahakan sebisa mungkin kita gunakan intelligence kita sendiri.
+[0:57:13] Tentunya boleh kita manfaatkan AI tapi jangan bergantung pada AI. Boleh berikutnya Mas?
+[0:57:18] Nah, berikutnya adalah kebepiraan penilaian. Jadi intinya semua yang ada di proposal itu, itu nanti akan kita nilai. Tapi bobotnya berbeda-beda.
+[0:57:27] Yang pertama, Problems dan User Insight, ini 15%. Ini hubungannya sama tadi, sama problem statement dan juga persona tadi.
+[0:57:35] Dan juga hasil validasinya, itu bobotnya 12%.
+[0:57:38] Kemudian berikutnya Solution dan Value Proposition, tadi ya konsep solusinya seperti apa, manfaatnya apa, itu kita hargai 20%.
+[0:57:47] berikutnya implementasi metateknologinya, seberapa besar pemanfaatan teknologi meta di bagian solusi ini,
+[0:57:56] yang jadi bagian di solusi ini, seberapa strategis manfaatnya, itu kita nilai 15%.
+[0:58:01] Market opportunity, ruang pasar-nya, meskipun tadi use case-nya di awal adalah untuk perusahaan yang spesifik,
+[0:58:08] tapi kan tentu kita harap itu tidak hanya dapat dimanfaatkan oleh perusahaan tersebut kan,
+[0:58:13] suatu saat kan kita juga harapkan bisa dimanfaatkan oleh yang lain.
+[0:58:16] Nah, ini seberapa besar keluangnya itu nilainya adalah 10%.
+[0:58:20] Berikutnya adalah bisnis model dan impact tadi ya,
+[0:58:23] manfaatnya seberapa besar, baik finansial dan punan finansial, 15%.
+[0:58:27] Strategi adoptsinya 10%,
+[0:58:29] lalu kemudian rencana dan implementasinya dan visibilitas teknisnya itu 10%.
+[0:58:35] Dan yang terakhir, kita juga tentu akan menilai kualitas dan komposisi tim,
+[0:58:41] dan juga kualitas dari proposalnya itu nilainya 5%.
+[0:58:45] Jadi kurang abis seperti itu ada 8 poin penilehan, tentunya itu kita ambil semuanya dari proposal.
+[0:58:50] Baik, saya rasa sudah cukup Mas Indra mengenai format proposal dan juga penilehan-penilehan.
+[0:58:57] Cek malikan ke Mas Indra, Silahkan Nas.
+[0:58:59] Baik, terima kasih, Pak Indra yang sangat jelas banget nih jadi presbek waktu kuliah di jelasan oleh dosen yang sangat-sangat
+[0:59:10] Experience di bidangnya gitu.
